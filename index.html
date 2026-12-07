@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrato de Renovação de Namoro</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+
+.container{
+    background:white;
+    max-width:700px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+.contrato{
+    text-align:left;
+    line-height:1.7;
+    margin-top:20px;
+}
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#resultado{
+    display:none;
+    margin-top:25px;
+    color:#28a745;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📜 Contrato Oficial de Renovação de Namoro ❤️</h1>
+
+<p>
+Entre as partes:
+<br><br>
+<strong>Gerson Jhonatan Adão Mattos</strong>
+e
+<strong>Camila de Almeida Siqueira Pires</strong>
+</p>
+
+<div class="contrato">
+
+<p>
+Fica oficialmente proposta a renovação do presente namoro
+por mais 1 (um) ano, contendo:
+</p>
+
+<ul>
+<li>Amor diário e sem moderação ❤️</li>
+<li>Abraços ilimitados 🤗</li>
+<li>Beijos conforme demanda 😘</li>
+<li>Companheirismo em todos os momentos 🥰</li>
+<li>Construção de novas memórias juntos ✨</li>
+</ul>
+
+<p>
+Ao clicar no botão abaixo, a contratada declara estar ciente de que é uma pessoa maravilhosa e aceita renovar oficialmente o namoro por mais um ano.
+</p>
+
+</div>
+
+<button onclick="aceitar()">
+ACEITO RENOVAR NOSSO NAMORO ❤️
+</button>
+
+<div id="resultado">
+✅ Contrato aceito com sucesso!<br>
+Agora temos mais um ano de amor garantido. ❤️
+</div>
+
+</div>
+
+<script>
+function aceitar(){
+    document.getElementById('resultado').style.display='block';
+}
+</script>
+
+</body>
+</html>
